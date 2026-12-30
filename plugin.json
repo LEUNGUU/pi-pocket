@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "yuriliang.pocket",
+	"version": "0.1.0",
+	"title": "Pocket",
+	"description": "A phone look for Pi Roam: the sessions as a chat app lists them, everything within a thumb's reach.",
+	"icon": "chat_bubble",
+	"requires": ["pi.coding", "pi.sessions", "pi.transcript"]
+}

@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "pocket-test-host",
+	"version": "0.0.0",
+	"title": "Test host",
+	"description": "Stands in for a host around the page in Pocket's tests."
+}
